@@ -2,9 +2,13 @@
 
 HelloHop is an independent WhatsApp API for developers.
 
-<!-- FABLE-PENDING -->
-This plugin lets Claude read the status of one WhatsApp number you link to HelloHop, the chats it has seen, recent messages, groups, communities and contacts, and check whether phone numbers you already have are still on WhatsApp. Sending messages is off by default and must be turned on deliberately.
-<!-- /FABLE-PENDING -->
+This connector gives Claude access to one WhatsApp number that you link to your HelloHop account.
+
+Ask Claude what the latest messages in a chat say or who is in a group. Claude can read the number's status, the chats it has seen, recent messages, groups, communities and stored contact entries. Use it to summarize a long chat or draft a reply for you to review.
+
+Claude can also check whether phone numbers you already have are still on WhatsApp. Each request takes up to 50 numbers. Checks run in the background and are spaced out, and each linked number has a daily check allowance. A long list can take hours or days to finish.
+
+Sending messages is off by default and must be turned on deliberately. With sending on, Claude can send text, media by URL, polls and reactions from your number. It can also edit or delete recent messages the number sent. Because the messages Claude reads are written by other people, have a person approve each send.
 
 HelloHop is not affiliated with or endorsed by WhatsApp or Meta.
 
@@ -14,7 +18,7 @@ HelloHop is not affiliated with or endorsed by WhatsApp or Meta.
 - A channel API token (or an account key that starts with `hh_acct_`) and the channel ID.
 - Node.js 22 or later. The plugin starts the open source `hellohop-mcp` server with `npx` (pinned to version 0.4.1).
 
-Pricing: $25 USD per number per month. Number checks (15 per day) are included with every paid number, and the sandbox is free.
+Pricing: $25 USD per number per month, and paid numbers include the number checker. The free sandbox makes 15 live number checks per day.
 
 ## Install
 
