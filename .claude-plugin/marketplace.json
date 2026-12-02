@@ -1,0 +1,12 @@
+{
+  "name": "hellohop-plugins",
+  "description": "HelloHop plugins for Claude",
+  "owner": { "name": "socialgroundco", "email": "info@hellohop.app" },
+  "plugins": [
+    {
+      "name": "hellohop",
+      "source": "./",
+      "description": "Read WhatsApp chats and groups, and send messages when allowed, through the HelloHop API."
+    }
+  ]
+}

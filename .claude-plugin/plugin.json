@@ -1,0 +1,40 @@
+{
+  "name": "hellohop",
+  "displayName": "HelloHop",
+  "version": "0.4.1",
+  "description": "Read WhatsApp chats and groups, and send messages when allowed, through the HelloHop API.",
+  "author": { "name": "socialgroundco", "email": "info@hellohop.app", "url": "https://hellohop.app" },
+  "homepage": "https://hellohop.app",
+  "repository": "https://github.com/socialgroundco/hellohop-mcp",
+  "license": "MIT",
+  "keywords": ["whatsapp", "mcp", "messaging", "groups", "hellohop"],
+  "supportUrl": "https://hellohop.app/docs/mcp",
+  "privacyPolicyUrl": "https://hellohop.app/privacy",
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "HelloHop API token",
+      "description": "A channel key, or an account key (starts with hh_acct_). Get a free sandbox token at https://hellohop.app",
+      "required": true,
+      "sensitive": true
+    },
+    "channel_id": {
+      "type": "string",
+      "title": "Channel ID",
+      "description": "The one WhatsApp number (channel) this plugin operates on.",
+      "required": true
+    },
+    "allow_send": {
+      "type": "boolean",
+      "title": "Allow sending messages",
+      "description": "Off by default. When on, the send tools are registered and each call sends a real WhatsApp message from the linked number. Read the README first.",
+      "default": false
+    },
+    "api_url": {
+      "type": "string",
+      "title": "API base URL (optional)",
+      "description": "Leave as is to use the public HelloHop API.",
+      "default": "https://api.hellohop.app/v1"
+    }
+  }
+}
