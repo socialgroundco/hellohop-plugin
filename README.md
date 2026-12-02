@@ -8,7 +8,7 @@ Ask Claude what the latest messages in a chat say or who is in a group. Claude c
 
 Claude can also check whether phone numbers you already have are still on WhatsApp. Each request takes up to 50 numbers. Checks run in the background and are spaced out, and each linked number has a daily check allowance. A long list can take hours or days to finish.
 
-Sending messages is off by default and must be turned on deliberately. With sending on, Claude can send text, media by URL, polls and reactions from your number. It can also edit or delete recent messages the number sent. Because the messages Claude reads are written by other people, have a person approve each send.
+Sending messages is off by default and must be turned on deliberately. With sending on, Claude can send text, media by URL, polls and reactions from your number. It can also delete recent messages the number sent. Because the messages Claude reads are written by other people, have a person approve each send.
 
 HelloHop is not affiliated with or endorsed by WhatsApp or Meta.
 
@@ -16,7 +16,7 @@ HelloHop is not affiliated with or endorsed by WhatsApp or Meta.
 
 - A HelloHop account with one WhatsApp number linked. A free sandbox is available at https://hellohop.app.
 - A channel API token (or an account key that starts with `hh_acct_`) and the channel ID.
-- Node.js 22 or later. The plugin starts the open source `hellohop-mcp` server with `npx` (pinned to version 0.4.1).
+- Node.js 22 or later. The plugin starts the open source `hellohop-mcp` server with `npx` (pinned to version 0.4.2).
 
 Pricing: $25 USD per number per month, and paid numbers include the number checker. The free sandbox makes 15 live number checks per day.
 
@@ -35,7 +35,7 @@ Claude Code then asks for your API token, channel ID, and whether to allow sendi
 
 Read: `channel_status`, `list_chats`, `read_messages`, `list_groups`, `get_group`, `get_community`, `list_community_subgroups`, `get_contact`, `check_numbers` (starts a background check, sends no message).
 
-Send (only when sending is on): `send_text`, `send_media`, `send_poll`, `react`, `unreact`, `edit_message`, `delete_message`.
+Send (only when sending is on): `send_text`, `send_media`, `send_poll`, `react`, `unreact`, `delete_message`.
 
 Full documentation: https://hellohop.app/docs/mcp
 

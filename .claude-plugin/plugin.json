@@ -1,7 +1,7 @@
 {
   "name": "hellohop",
   "displayName": "HelloHop",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Read WhatsApp chats and groups, and send messages when allowed, through the HelloHop API.",
   "author": { "name": "socialgroundco", "email": "info@hellohop.app", "url": "https://hellohop.app" },
   "homepage": "https://hellohop.app",
